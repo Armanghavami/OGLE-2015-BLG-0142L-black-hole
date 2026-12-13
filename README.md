@@ -6,6 +6,10 @@ Paper, posterior samples and model scripts. Author: Arman Ghavami. Nickname of t
 - Archived release with DOI: https://doi.org/10.5281/zenodo.25138229
 - Project page: https://armanghavami.github.io/OGLE-2015-BLG-0142L-black-hole/
 
+![Steppenwolf up close: the black shadow of the hole in front of the Milky Way bulge, whose stars are bent into rings and arcs](docs/img/steppenwolf_close_1280.jpg)
+
+What the hole would look like to a camera at rest 709 km (30 Schwarzschild radii) away, looking along our line of sight: exact general-relativistic light bending around 8 solar masses, in front of the real Gaia DR3 sky in this direction (936,000 stars brighter than G = 13 plus the summed light of all fainter ones). No spin and no accretion disc are assumed. Full size and a second view showing the Einstein ring are on the [project page](https://armanghavami.github.io/OGLE-2015-BLG-0142L-black-hole/#pictures); the scripts are in [code/render](code/render).
+
 ![The lens plane to scale with the two lensed images of the source at three dates, the Gaia light curve, and the predicted lens position in mid-2027](docs/hero.png)
 
 The picture is computed from the paper's numbers with the exact point-lens equation (only the source disc is enlarged, about 100 times, so its images can be seen); the script is [code/page_figure.py](code/page_figure.py).
@@ -39,6 +43,7 @@ A luminous lens at that position would be seen with adaptive-optics imaging; a n
 | paper | Manuscript (PDF and Markdown) and figures |
 | data | 20,000 posterior samples of the fiducial model: mass, distance, Einstein radius, parallax, relative proper motion (geocentric and heliocentric), lens class |
 | code | Galactic model, Monte Carlo check, natal kicks, binary-source simulation, 2027 prediction, project-page figure (Python 3, numpy, scipy, astropy, matplotlib); see code/README.txt |
+| code/render | Pictures of the black hole: exact Schwarzschild ray tracing in front of the Gaia DR3 sky; see code/render/README.md |
 | docs | Project page (GitHub Pages) |
 
 ## Reproduce

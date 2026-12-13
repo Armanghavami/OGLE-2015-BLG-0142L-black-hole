@@ -7,7 +7,7 @@
 <meta name="description" content="A long microlensing event with a small published parallax and a Gaia DR4 Einstein radius: a candidate isolated stellar-mass black hole of about 8 solar masses. Paper, posterior samples and code.">
 <meta property="og:title" content="OGLE-2015-BLG-0142L: a candidate isolated black hole">
 <meta property="og:description" content="P(black hole) about 0.88, mass about 8 (5 to 11) solar masses. Testable by imaging in 2027.">
-<meta property="og:image" content="hero.png">
+<meta property="og:image" content="img/steppenwolf_close_1280.jpg">
 <style>
   :root{
     --bg:#191919; --panel:#202020; --line:#2e2e2e; --text:#efefef; --muted:#9c9c9c;
@@ -76,6 +76,18 @@
 </header>
 
 <figure>
+  <a href="img/steppenwolf_close.jpg"><img src="img/steppenwolf_close.jpg" srcset="img/steppenwolf_close_1280.jpg 1280w, img/steppenwolf_close.jpg 2560w" sizes="(max-width:1180px) 100vw, 1132px"
+       alt="A black disc, the shadow of the black hole, surrounded by the star field of the Milky Way bulge, which is stretched into rings and arcs by the bending of light."></a>
+  <figcaption><b>Steppenwolf up close, computed from general relativity and real star positions.</b> A camera at rest 709 km
+  (30 Schwarzschild radii) from a non-spinning black hole of 8 solar masses looks along our line of sight to the lens; Galactic north is up,
+  the picture is 44° wide. Every pixel is an exact light ray traced through the curved space-time to the sky behind.
+  The black disc is the shadow (radius 4.9°). The sky directly behind the hole appears as the Einstein ring at 16.2°, and inside it the
+  whole sky appears again, squeezed towards the shadow. The background is the real sky from Gaia DR3: 936,000 stars brighter than G = 13
+  near the sightline, each with its own brightness and colour, and the summed light of all fainter stars. There is no glowing disc:
+  an isolated black hole has almost nothing to swallow. How it is computed is <a href="#pictures">below</a>.</figcaption>
+</figure>
+
+<figure>
   <a href="hero_2x.png"><img src="hero_2x.png" srcset="hero.png 2250w, hero_2x.png 3300w" sizes="(max-width:1180px) 100vw, 1132px"
        alt="Left: the lens plane to scale, with the Einstein ring of radius 2.73 milliarcseconds, the path of the source star relative to the lens, and the two lensed images of the source at three dates (2015 August 15, magnification 1.97; the peak on 2015 December 14.7, magnification 8.89; 2016 April 15, magnification 1.81). Top right: the magnification curve with the published parallax and the Gaia DR4 photometry. Bottom right: the predicted position of the lens relative to the source in mid-2027, 51 milliarcseconds at position angle 157 degrees."></a>
   <figcaption>Everything in this picture is computed, not drawn: the two images come from the exact point-lens equation for the
@@ -112,7 +124,7 @@
 </section>
 
 <section>
-  <h2>How the picture is computed</h2>
+  <h2>How the lens-plane figure is computed</h2>
   <p>All angles are in units of θ<sub>E</sub> = 2.73 mas. For a point lens, a light ray seen at position <b>θ</b> comes from the source-plane position <b>β</b>:</p>
   <div class="eq"><b>β</b> = <b>θ</b> − <b>θ</b> / |<b>θ</b>|<sup>2</sup>
     <span class="note">The lens equation. Each pixel of the image plane is traced back to the source plane and coloured by the source's surface brightness there (linear limb darkening, coefficient 0.6). Surface brightness is conserved, so this gives the images exactly.</span></div>
@@ -130,6 +142,30 @@
     <tr><td>2015 Dec 14.7 (peak)</td><td class="num">0.113</td><td class="num">8.892</td><td class="num">9.026 (enlarged disc; exact 9.023)</td></tr>
     <tr><td>2016 Apr 15</td><td class="num">0.631</td><td class="num">1.812</td><td class="num">1.812</td></tr>
   </table>
+</section>
+
+<section id="pictures">
+  <h2>How the black-hole pictures are computed</h2>
+  <p>The camera sits at rest at radius <i class="v">r</i><sub>0</sub> from the hole. A light ray that reaches the camera at angle ψ from the
+  direction of the hole has impact parameter <i class="v">b</i>, and its path obeys the Schwarzschild orbit equation
+  (<i class="v">u</i> = 1/<i class="v">r</i>, <i class="v">r</i><sub>s</sub> = 2<i class="v">GM</i>/<i class="v">c</i><sup>2</sup> = 23.6 km for 8 solar masses):</p>
+  <div class="eq"><i class="v">b</i> = <i class="v">r</i><sub>0</sub> sin ψ / (1 − <i class="v">r</i><sub>s</sub>/<i class="v">r</i><sub>0</sub>)<sup>1/2</sup>,&nbsp;&nbsp;&nbsp;
+      (d<i class="v">u</i>/dφ)<sup>2</sup> = 1/<i class="v">b</i><sup>2</sup> − <i class="v">u</i><sup>2</sup> (1 − <i class="v">r</i><sub>s</sub><i class="v">u</i>)
+    <span class="note">Rays with <i class="v">b</i> &lt; (3√3/2) <i class="v">r</i><sub>s</sub> end in the hole and form the shadow. For the others the angle swept on the way out, Δφ, is an exact integral
+    over <i class="v">u</i> (through the point of closest approach for rays that first head inwards); the ray then arrives from the direction at angle π − Δφ from the hole.
+    Checked against direct numerical integration of the orbit to 10<sup>−8</sup>.</span></div>
+  <p>Gravitational lensing keeps surface brightness, so each pixel simply takes the brightness of the sky in the direction its ray came from.
+  The sky is built from Gaia DR3: G magnitudes give the brightness, BP−RP gives a blackbody colour (CIE 1931 colour matching), and the stars are blurred only by a
+  small camera point-spread function. The same hole seen from ten times farther away shows the Einstein ring more clearly:</p>
+  <figure>
+    <a href="img/steppenwolf_ring.jpg"><img src="img/steppenwolf_ring.jpg" srcset="img/steppenwolf_ring_1280.jpg 1280w, img/steppenwolf_ring.jpg 2560w" sizes="(max-width:1180px) 100vw, 1132px"
+         alt="The same black hole from farther away: a small black shadow inside a circle of stretched star arcs, the Einstein ring, with the bulge star field around it."></a>
+    <figcaption>The same hole from 7,090 km (300 Schwarzschild radii), 20° wide. The ring of stretched star arcs at 4.8° is the Einstein ring; stars inside it are the
+    second, flipped images of the sky around it, crowded towards the shadow (radius 0.50°).</figcaption>
+  </figure>
+  <p>Simplifications: no spin, no accretion disc, a camera at rest, and the background is the sky as Gaia sees it from the Solar System
+  (seen from the hole's own position the nearer stars would sit in slightly different places). The scripts are in
+  <a href="https://github.com/Armanghavami/OGLE-2015-BLG-0142L-black-hole/tree/main/code/render">code/render</a>.</p>
 </section>
 
 <section>
@@ -166,7 +202,8 @@ cd OGLE-2015-BLG-0142L-black-hole/code
 python3 grid_steps.py      # class probabilities step by step
 python3 prior3_alt.py      # fifteen alternative population models, posterior samples
 python3 helio.py           # mid-2027 separation and position angle
-python3 page_figure.py     # the figure on this page</pre>
+python3 page_figure.py     # the lens-plane figure on this page
+cd render; python3 fetch_sky.py; python3 bh_render.py 30 2560 3   # the black-hole picture (see render/README.md)</pre>
   <p>Python 3 with numpy, scipy, astropy and matplotlib. The OGLE photometry is not redistributed; see <code>code/README.txt</code>.</p>
 </section>
 
