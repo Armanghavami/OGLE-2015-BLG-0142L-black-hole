@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OGLE-2015-BLG-0142L: a candidate isolated black hole</title>
+<meta name="description" content="A long microlensing event with a small published parallax and a Gaia DR4 Einstein radius: a candidate isolated stellar-mass black hole of about 8 solar masses. Paper, posterior samples and code.">
+<meta property="og:title" content="OGLE-2015-BLG-0142L: a candidate isolated black hole">
+<meta property="og:description" content="P(black hole) about 0.88, mass about 8 (5 to 11) solar masses. Testable by imaging in 2027.">
+<meta property="og:image" content="hero.png">
+<style>
+  :root{
+    --bg:#191919; --panel:#202020; --line:#2e2e2e; --text:#efefef; --muted:#9c9c9c;
+    --blue:#338ced; --orange:#e76624; --aqua:#00a888;
+  }
+  *{box-sizing:border-box}
+  html{background:var(--bg)}
+  body{margin:0;color:var(--text);background:var(--bg);
+       font:16px/1.6 Inter,"Segoe UI",system-ui,-apple-system,Helvetica,Arial,sans-serif}
+  a{color:var(--blue);text-decoration:none} a:hover{text-decoration:underline}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+  header{padding:56px 0 24px}
+  .eyebrow{color:var(--muted);font-size:14px;letter-spacing:.06em;text-transform:uppercase;margin:0 0 10px}
+  h1{font-size:clamp(28px,4vw,44px);line-height:1.15;margin:0 0 14px;font-weight:650}
+  .lede{font-size:19px;color:#d6d6d6;max-width:860px;margin:0}
+  .author{color:var(--muted);margin:14px 0 0}
+  .buttons{display:flex;flex-wrap:wrap;gap:10px;margin:24px 0 0}
+  .btn{display:inline-block;padding:9px 16px;border:1px solid var(--line);border-radius:8px;background:var(--panel);
+       color:var(--text);font-size:15px}
+  .btn:hover{border-color:#4a4a4a;text-decoration:none}
+  .btn.primary{background:var(--blue);border-color:var(--blue);color:#fff}
+  figure{margin:28px 0 8px}
+  figure img{width:100%;height:auto;display:block;border-radius:10px;border:1px solid var(--line)}
+  figcaption{color:var(--muted);font-size:14px;margin-top:10px;max-width:980px}
+  section{padding:28px 0;border-top:1px solid var(--line)}
+  h2{font-size:24px;margin:0 0 14px;font-weight:620}
+  p{max-width:860px}
+  .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin:8px 0 0}
+  .stat{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+  .stat .v{font-size:30px;font-weight:650;line-height:1.1}
+  .stat .k{color:var(--muted);font-size:14px;margin-top:6px}
+  table{border-collapse:collapse;width:100%;max-width:860px;font-size:15px}
+  td,th{padding:9px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+  th{color:var(--muted);font-weight:500}
+  td.num{font-variant-numeric:tabular-nums}
+  .eq{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px 18px;margin:12px 0;
+      font-family:"STIX Two Math","Cambria Math","Latin Modern Math",Georgia,serif;font-size:19px;overflow-x:auto;max-width:860px}
+  .eq .note{font-family:Inter,system-ui,sans-serif;font-size:14px;color:var(--muted);display:block;margin-top:6px}
+  i.v{font-style:italic}
+  ol li,ul li{margin:6px 0;max-width:840px}
+  pre{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px 16px;overflow-x:auto;
+      font:13.5px/1.5 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:#dcdcdc;max-width:860px;white-space:pre-wrap}
+  @media (max-width:700px){ table{display:block;overflow-x:auto} .stat .v{font-size:26px} header{padding-top:32px} }
+  code{font:14px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:#dcdcdc}
+  footer{color:var(--muted);font-size:14px;padding:28px 0 56px;border-top:1px solid var(--line)}
+  .tag{display:inline-block;font-size:13px;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:2px 10px;margin-right:6px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <p class="eyebrow">Gravitational microlensing · Gaia DR4 · candidate</p>
+  <h1>OGLE-2015-BLG-0142L: a candidate isolated black hole</h1>
+  <p class="lede">A star in the Galactic bulge brightened for about a year in 2015–2016 as an unseen object passed in front of it.
+  The event was long and its microlens parallax was small, which points to a heavy, dark lens. Combined with the Einstein radius
+  measured by Gaia DR4, a Galactic model gives a black-hole probability of about 0.88 and a mass of about 8 solar masses.
+  We nickname the lens <b>Steppenwolf</b>.</p>
+  <p class="author">Arman Ghavami · 2026 · <a href="https://doi.org/10.5281/zenodo.25138229">doi:10.5281/zenodo.25138229</a></p>
+  <div class="buttons">
+    <a class="btn primary" href="https://github.com/Armanghavami/OGLE-2015-BLG-0142L-black-hole/raw/main/paper/Ghavami_2026_OGLE-2015-BLG-0142L_candidate_black_hole.pdf">Read the paper (PDF)</a>
+    <a class="btn" href="https://doi.org/10.5281/zenodo.25138229">Zenodo record</a>
+    <a class="btn" href="https://github.com/Armanghavami/OGLE-2015-BLG-0142L-black-hole">Code and data on GitHub</a>
+    <a class="btn" href="https://github.com/Armanghavami/OGLE-2015-BLG-0142L-black-hole/raw/main/data/OGLE-2015-BLG-0142L_posterior_samples.csv">Posterior samples (CSV)</a>
+  </div>
+</header>
+
+<figure>
+  <a href="hero_2x.png"><img src="hero_2x.png" srcset="hero.png 2250w, hero_2x.png 3300w" sizes="(max-width:1180px) 100vw, 1132px"
+       alt="Left: the lens plane to scale, with the Einstein ring of radius 2.73 milliarcseconds, the path of the source star relative to the lens, and the two lensed images of the source at three dates (2015 August 15, magnification 1.97; the peak on 2015 December 14.7, magnification 8.89; 2016 April 15, magnification 1.81). Top right: the magnification curve with the published parallax and the Gaia DR4 photometry. Bottom right: the predicted position of the lens relative to the source in mid-2027, 51 milliarcseconds at position angle 157 degrees."></a>
+  <figcaption>Everything in this picture is computed, not drawn: the two images come from the exact point-lens equation for the
+  fitted path of the source, the light curve from the same model, and the 2027 cloud from the 20,000 posterior samples released
+  with the paper. Only the source disc is enlarged (about 100 times) so that its images can be seen.
+  The script is <a href="https://github.com/Armanghavami/OGLE-2015-BLG-0142L-black-hole/blob/main/code/page_figure.py">code/page_figure.py</a>.</figcaption>
+</figure>
+
+<section>
+  <h2>The result in four numbers</h2>
+  <div class="stats">
+    <div class="stat"><div class="v">0.88</div><div class="k">probability that the lens is a black hole (0.59–0.96 over fifteen alternative population models)</div></div>
+    <div class="stat"><div class="v">8.0 M<sub>☉</sub></div><div class="k">mass with the Galactic model, 68 % range 5.0–11.3 (6.7 from the data alone)</div></div>
+    <div class="stat"><div class="v">4.5 kpc</div><div class="k">lens distance, 68 % range 3.2–6.1</div></div>
+    <div class="stat"><div class="v">51 mas</div><div class="k">lens–source separation in mid-2027, at position angle 157°</div></div>
+  </div>
+</section>
+
+<section>
+  <h2>Why a black hole?</h2>
+  <p>A microlensing event lasts a time <i class="v">t</i><sub>E</sub> that mixes the lens mass, its distance and its speed.
+  Two extra measurements break the mix: the angular Einstein radius θ<sub>E</sub> and the microlens parallax π<sub>E</sub>.
+  Together they give the mass directly.</p>
+  <div class="eq">M = θ<sub>E</sub> / (κ π<sub>E</sub>),&nbsp;&nbsp; κ = 8.144 mas M<sub>☉</sub><sup>−1</sup>
+    <span class="note">With θ<sub>E</sub> = 2.73 mas (Gaia DR4) and π<sub>E</sub> ≈ 0.058 (Poleski et al. 2021) this is about 5.8 M<sub>☉</sub>.</span></div>
+  <ol>
+    <li><b>A long event with a small parallax.</b> The OGLE collaboration published π<sub>E</sub> ≈ 0.058 and <i class="v">t</i><sub>E</sub> ≈ 196 days for this event. Events in this part of the timescale–parallax plane are mostly black holes in Galactic simulations.</li>
+    <li><b>Gaia agrees on its own.</b> The Gaia DR4 light curve alone prefers the published parallax over no parallax under every noise model tested, returns the same timescale and impact parameter, and limits blended light to about 10–16 %.</li>
+    <li><b>The lens is dark.</b> A main-sequence star heavy enough to explain the event would be brighter than the whole source (G = 19.05). It is not seen.</li>
+    <li><b>The Einstein radius fits.</b> Gaia DR4 lists θ<sub>E</sub> = 2.73 ± 0.73 mas. We calibrated how reliable that uncertainty is at this brightness. Even if θ<sub>E</sub> is ignored altogether, the black-hole probability is 0.80 in the fiducial model.</li>
+  </ol>
+  <p>The claim is a <b>candidate</b>. It is conditional on the published parallax and on the population model, and source orbital
+  motion (xallarap) can only be excluded directly by a joint fit of the full OGLE and Gaia data.</p>
+</section>
+
+<section>
+  <h2>How the picture is computed</h2>
+  <p>All angles are in units of θ<sub>E</sub> = 2.73 mas. For a point lens, a light ray seen at position <b>θ</b> comes from the source-plane position <b>β</b>:</p>
+  <div class="eq"><b>β</b> = <b>θ</b> − <b>θ</b> / |<b>θ</b>|<sup>2</sup>
+    <span class="note">The lens equation. Each pixel of the image plane is traced back to the source plane and coloured by the source's surface brightness there (linear limb darkening, coefficient 0.6). Surface brightness is conserved, so this gives the images exactly.</span></div>
+  <div class="eq">θ<sub>±</sub> = ½ [ <i class="v">u</i> ± (<i class="v">u</i><sup>2</sup> + 4)<sup>1/2</sup> ],&nbsp;&nbsp;&nbsp;
+      A(<i class="v">u</i>) = (<i class="v">u</i><sup>2</sup> + 2) / [ <i class="v">u</i> (<i class="v">u</i><sup>2</sup> + 4)<sup>1/2</sup> ]
+    <span class="note">Positions of the two images along the lens–source line and the total magnification for a source at separation <i class="v">u</i>.</span></div>
+  <div class="eq"><b>u</b>(<i class="v">t</i>) = τ <b>ê</b> + <i class="v">u</i><sub>0</sub> <b>ê</b><sub>⊥</sub> + π<sub>E</sub> Δ<b>s</b>(<i class="v">t</i>),&nbsp;&nbsp; τ = (<i class="v">t</i> − <i class="v">t</i><sub>0</sub>)/<i class="v">t</i><sub>E</sub>
+    <span class="note">The lens–source separation seen from Earth (geocentric frame; Gould 2004). <b>ê</b> points along the parallax vector (π<sub>E,N</sub>, π<sub>E,E</sub>) = (−0.05, 0.03); Δ<b>s</b> is the Sun's projected position relative to its position and linear motion at <i class="v">t</i><sub>0</sub>, from the built-in Earth ephemeris of astropy. <i class="v">t</i><sub>0</sub> = HJD 2457371.2 (2015 December 14.7 UT), <i class="v">t</i><sub>E</sub> = 196 d, <i class="v">u</i><sub>0</sub> = 0.113. The sign of <i class="v">u</i><sub>0</sub> (which side the source passed) is not constrained here; one choice is shown.</span></div>
+  <p>Check of the rendering: adding up the light of the traced images gives magnifications of 1.969, 9.026 and 1.812 at the three dates.
+  For the enlarged disc, direct integration of A(<i class="v">u</i>) over the disc gives 1.969, 9.023 and 1.812.
+  For the real, much smaller source the point-source values 1.968, 8.892 and 1.812 apply, and those are the numbers printed in the figure.</p>
+  <table>
+    <tr><th>Date</th><th>Separation <i class="v">u</i> (θ<sub>E</sub>)</th><th>Magnification, point source</th><th>Magnification of the drawn images</th></tr>
+    <tr><td>2015 Aug 15</td><td class="num">0.567</td><td class="num">1.968</td><td class="num">1.969</td></tr>
+    <tr><td>2015 Dec 14.7 (peak)</td><td class="num">0.113</td><td class="num">8.892</td><td class="num">9.026 (enlarged disc; exact 9.023)</td></tr>
+    <tr><td>2016 Apr 15</td><td class="num">0.631</td><td class="num">1.812</td><td class="num">1.812</td></tr>
+  </table>
+</section>
+
+<section>
+  <h2>Where to look in 2027</h2>
+  <p>Imaging measures the heliocentric relative proper motion, which differs from the geocentric direction given by the parallax:</p>
+  <div class="eq"><b>μ</b><sub>hel</sub> = <b>μ</b><sub>geo</sub> + <b>v</b><sub>⊕,⊥</sub> π<sub>rel</sub> / AU,&nbsp;&nbsp; π<sub>rel</sub> = θ<sub>E</sub> π<sub>E</sub>
+    <span class="note"><b>v</b><sub>⊕,⊥</sub> is the Earth's velocity at <i class="v">t</i><sub>0</sub> projected on the sky, (−0.11, −6.34) AU yr<sup>−1</sup> in (north, east).</span></div>
+  <table>
+    <tr><th></th><th>Value</th></tr>
+    <tr><td>Source</td><td>Gaia DR4 4042386316815947648, G = 19.05</td></tr>
+    <tr><td>Position (ICRS)</td><td class="num">RA 269.14822°, Dec −33.93964° (l = 356.89°, b = −4.56°)</td></tr>
+    <tr><td>Peak of the event</td><td>mid-December 2015 (HJD 2457370.8–2457371.2)</td></tr>
+    <tr><td>Heliocentric relative proper motion</td><td class="num">4.5 (2.5–6.2) mas yr<sup>−1</sup></td></tr>
+    <tr><td>Separation, mid-2027</td><td class="num">51 mas (29–72, 68 %); black-hole branch 55 mas (38–74)</td></tr>
+    <tr><td>Position angle of the lens from the source</td><td class="num">157° (135–178°), north through east</td></tr>
+  </table>
+  <p>A luminous lens at that position would show up in adaptive-optics imaging; a non-detection would exclude the luminous
+  alternatives above the imaging sensitivity. At 51 mas the pair is near the diffraction limit of an 8 m telescope in the K band
+  and well resolved by the ELT.</p>
+</section>
+
+<section>
+  <h2>What would confirm or refute it</h2>
+  <ol>
+    <li>A joint fit of the full OGLE light curve with the Gaia data, giving the parallax with its covariance and testing source orbital motion directly.</li>
+    <li>High-resolution imaging (VLT or Keck adaptive optics, JWST, later the ELT) at the separation and position angle above.</li>
+  </ol>
+</section>
+
+<section>
+  <h2>Reproduce</h2>
+<pre>git clone https://github.com/Armanghavami/OGLE-2015-BLG-0142L-black-hole
+cd OGLE-2015-BLG-0142L-black-hole/code
+python3 grid_steps.py      # class probabilities step by step
+python3 prior3_alt.py      # fifteen alternative population models, posterior samples
+python3 helio.py           # mid-2027 separation and position angle
+python3 page_figure.py     # the figure on this page</pre>
+  <p>Python 3 with numpy, scipy, astropy and matplotlib. The OGLE photometry is not redistributed; see <code>code/README.txt</code>.</p>
+</section>
+
+<section>
+  <h2>Cite</h2>
+<pre>Ghavami, A. (2026). OGLE-2015-BLG-0142L: a candidate isolated black hole from a long
+microlensing event with a small published parallax and a Gaia DR4 Einstein radius.
+Zenodo. https://doi.org/10.5281/zenodo.25138229</pre>
+</section>
+
+<footer>
+  <span class="tag">CC BY 4.0</span> Paper, data and code are licensed under Creative Commons Attribution 4.0.
+  This page uses only public Gaia DR4 data and published OGLE values. ·
+  <a href="https://armanghavami.github.io">armanghavami.github.io</a>
+</footer>
+
+</div>
+</body>
+</html>

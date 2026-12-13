@@ -29,6 +29,12 @@ Source orbital motion (Section 6)
   helio.py         heliocentric relative proper motion, separation and position angle in mid-2027; adds the two
                    heliocentric columns to the samples file.
 
+Project-page figure
+  page_figure.py   exact point-lens images of the source at three dates (lens equation traced pixel by pixel), the
+                   magnification curve with the published parallax, and the mid-2027 lens position from the posterior
+                   samples; writes ../docs/hero.png and a check of the traced magnifications against the analytic ones.
+                   The Gaia data points are drawn only if the Gaia CSV described in data_head.py is present.
+
 Posterior samples file (OGLE-2015-BLG-0142L_posterior_samples.csv, deposited with the paper), one row per sample:
   mass_msun, distance_kpc, thetaE_mas, piE, mu_rel_mas_per_yr (geocentric), class (0 star, 1 white dwarf,
   2 neutron star, 3 black hole), mu_hel_N_mas_per_yr, mu_hel_E_mas_per_yr (heliocentric, Section 7).

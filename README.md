@@ -4,6 +4,11 @@ Paper, posterior samples and model scripts. Author: Arman Ghavami. Nickname of t
 
 - Paper: [PDF](paper/Ghavami_2026_OGLE-2015-BLG-0142L_candidate_black_hole.pdf) · [Markdown](paper/OGLE-2015-BLG-0142L_paper.md)
 - Archived release with DOI: https://doi.org/10.5281/zenodo.25138229
+- Project page: https://armanghavami.github.io/OGLE-2015-BLG-0142L-black-hole/
+
+![The lens plane to scale with the two lensed images of the source at three dates, the Gaia light curve, and the predicted lens position in mid-2027](docs/hero.png)
+
+The picture is computed from the paper's numbers with the exact point-lens equation (only the source disc is enlarged, about 100 times, so its images can be seen); the script is [code/page_figure.py](code/page_figure.py).
 
 ![Estimated mass compared with other black holes](paper/figures/bh_fig4_compare_v5.png)
 
@@ -33,7 +38,8 @@ A luminous lens at that position would be seen with adaptive-optics imaging; a n
 |---|---|
 | paper | Manuscript (PDF and Markdown) and figures |
 | data | 20,000 posterior samples of the fiducial model: mass, distance, Einstein radius, parallax, relative proper motion (geocentric and heliocentric), lens class |
-| code | Galactic model, Monte Carlo check, natal kicks, binary-source simulation, 2027 prediction (Python 3, numpy, scipy, astropy); see code/README.txt |
+| code | Galactic model, Monte Carlo check, natal kicks, binary-source simulation, 2027 prediction, project-page figure (Python 3, numpy, scipy, astropy, matplotlib); see code/README.txt |
+| docs | Project page (GitHub Pages) |
 
 ## Reproduce
 
@@ -45,6 +51,7 @@ python3 prior3_alt.py        # fifteen alternative population models (Table 7), 
 python3 mc_rate.py 1 30      # Monte Carlo check (Table 10)
 python3 mc_kicks.py          # natal kicks (Table 11)
 python3 helio.py             # mid-2027 separation and position angle
+python3 page_figure.py       # the picture above and on the project page
 python3 xal_flux.py 300      # binary-source simulation (needs the public light curves, see code/data_head.py)
 ```
 
