@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "OGLE-2015-BLG-0142L: a candidate isolated black hole from a long microlensing event with a small published parallax and a Gaia DR4 Einstein radius"
+authors:
+  - family-names: Ghavami
+    given-names: Arman
+type: software
+version: 4.0.0
+date-released: 2026-12-13
+repository-code: "https://github.com/Armanghavami/OGLE-2015-BLG-0142L-black-hole"
+license: CC-BY-4.0
+doi: 10.5281/zenodo.25138229
+keywords:
+  - gravitational microlensing
+  - black holes
+  - Gaia DR4
+  - astrometry
+  - OGLE
